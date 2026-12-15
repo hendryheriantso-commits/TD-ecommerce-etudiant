@@ -10,8 +10,8 @@
 
 | Champ                                                   | Valeur      |
 | ------------------------------------------------------- | ----------- |
-| Promotion / groupe                                      |             |
-| Date du TD                                              |             |
+| Promotion / groupe                                      | P19B            |
+| Date du TD                                              | 15-12-2026            |
 | Dépôt Git (URL)                                         | https://... |
 | Branche rendue                                          | `main`      |
 | Dernier commit rendu (hash)                             |             |
@@ -21,8 +21,9 @@
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 | | | |mijoronirina122@gmail.com | |
-| 2 | | | | | |
+| 1 | MIJORO| Antsa Nomena|4800 |mijoronirina122@gmail.com  |Antsa67 |
+| 2 |RAVALISAONA |Hendry Heriantso |4777 |hendryheriantso@gmail.com | hendryheriantso-commits|
+
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
