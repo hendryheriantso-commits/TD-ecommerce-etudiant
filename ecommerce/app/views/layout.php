@@ -43,6 +43,6 @@
     <script src="/assets/js/slick.js"></script>
     <script src="/assets/js/lightbox.js"></script>
     <script src="/assets/js/isotope.js"></script>
-    <script src="/assets/js/custom.js"></s
+    <script src="/assets/js/custom.js"></script>
 </body>
 </html>

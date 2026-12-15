@@ -1,6 +1,3 @@
-create database commerce;
-use commerce;
-
 create table produit(
     id      INTEGER PRIMARY KEY auto_increment,
     nom     TEXT NOT NULL,
