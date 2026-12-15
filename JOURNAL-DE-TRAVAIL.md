@@ -36,8 +36,8 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Hendry| | termine|Creation sqlette |
-| 1 | Table `categorie`, menu issu de la base | Antsa| | termine| |
-| 2 | Table `produit`, liste des produits d'une catégorie | Antsa| | termine | |
+| 1 | Table `categorie`, menu issu de la base | Antsa| | termine| creation du table categorie avec attribut id et nom|
+| 2 | Table `produit`, liste des produits d'une catégorie | Antsa|| termine |creastion du table produit avec attribut id,nom,prix,note... |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
 | 5 | Backoffice : modification | | | | |
