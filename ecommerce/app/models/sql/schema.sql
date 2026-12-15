@@ -19,12 +19,7 @@ INSERT INTO produit (nom, prix, description, note, photo, categorie_id) VALUES
 ('Veste',   79.50, 'Veste mi-saison déperlante.',     3, 'men-03.jpg', 1);
 
 CREATE TABLE categorie (
-    id  INTEGER PRIMARY KEY AUTOINCREMENT,
-    nom TEXT NOT NULL
+id INTEGER PRIMARY KEY AUTOINCREMENT,
+nom TEXT NOT NULL
 );
-
-
-INSERT INTO categorie (nom) VALUES
-('men'),
-('women'),
-('kid');
+INSERT INTO categorie (nom) VALUES ('Men''s'), ('Women''s'), ('Kid''s');
